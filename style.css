@@ -1,0 +1,30 @@
+:root {
+  --bg: #f3f5fb;
+  --text: #17205a;
+  --accent: #ffb703;
+  --line: #c9cfe8;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #111738; --text: #eef0ff; --line: #343d73; color-scheme: dark; }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--text); font: 1.1rem/1.6 "Bricolage Grotesque", system-ui, sans-serif; }
+a { color: inherit; text-underline-offset: 4px; }
+.nav, main, footer { max-width: 960px; margin: 0 auto; padding: 1.25rem; }
+.nav { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
+.nav nav { display: flex; gap: 1.25rem; }
+.logo { font-weight: 800; text-decoration: none; }
+.hero { padding: 4rem 0 5rem; }
+h1 { font-size: clamp(3.5rem, 15vw, 9rem); line-height: .9; font-weight: 800; letter-spacing: -.03em; }
+.hero p { margin: 2rem 0 1.5rem; max-width: 30ch; font-size: 1.35rem; }
+section:not(.hero) { border-top: 2px solid var(--line); padding: 3rem 0; scroll-margin-top: 1rem; }
+h2 { font-size: 2rem; margin-bottom: 1rem; }
+.button { display: inline-block; background: var(--accent); color: #17205a; border: 0; border-radius: 6px; padding: .7rem 1.3rem; font: 600 1rem inherit; font-family: inherit; text-decoration: none; cursor: pointer; }
+.skills { display: flex; flex-wrap: wrap; gap: .75rem; list-style: none; }
+.skills li { border: 2px solid var(--line); border-radius: 99px; padding: .3rem 1rem; }
+article { padding: 1.25rem 0; border-bottom: 1px solid var(--line); }
+#contact p { margin: 1rem 0; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
